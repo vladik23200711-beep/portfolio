@@ -188,6 +188,6 @@ $result = $stmt->get_result();
         
         <a href="admin.php" class="admin-btn">⚙️ Панель управления (Добавить проект)</a>
     </div>
-
+<!-- Тестовое изменение -->
 </body>
 </html>
